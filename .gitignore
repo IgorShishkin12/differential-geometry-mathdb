@@ -6,6 +6,7 @@
 !/Examples/
 !/canonical-topology/
 !/DifferentialGeometry.lean
+!/PoincareLib.lean
 !/lakefile.toml
 !/lake-manifest.json
 !/lean-toolchain
